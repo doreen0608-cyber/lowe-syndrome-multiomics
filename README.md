@@ -117,4 +117,4 @@ log₂-transformed intensities.
 
 ## Contact
 
-Rong Du · doreen905 [at] hotmail.com
+Rong Du · doreen0608@gmail.com
